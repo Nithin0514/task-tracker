@@ -1,0 +1,14 @@
+name: CI
+
+on: [push]  # Trigger this workflow on every push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest  # Use latest Ubuntu runner
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3  # Get your code from GitHub
+
+      - name: Run build command
+        run: echo "Build successful"  # Replace with your actual build/test command
